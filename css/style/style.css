@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.navbar
+			{
+				height: auto;
+				width: 100%;
+			}
+.header
+			{
+				height: auto;
+				width: 100%;
+			}
+.place 
+            {
+                width: 100%;
+                height: auto;
+            }
+.placehead 
+            {
+                width: 100%;
+                height: auto;
+                font-size: 50px;
+            }
+.placess
+            {
+                width: 100%;
+                height: auto;
+            }
+.ple
+            {
+                width: 300px;
+                height: 300px;
+                background-size: 100% 100%;
+                
+            }
+.form1
+            {
+                max-width: 100%;
+                height: auto;
+            }
+
+.slid
+            {
+                max-width: 100%;
+                height: auto;
+            }
+.footer
+            {
+                max-width: 100%;
+                height: auto;
+            }
